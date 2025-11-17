@@ -1,0 +1,92 @@
+@font-face {
+  font-family: f1;
+  font-family: f2;
+  src: url(/fonts/VendSans-VariableFont_wght.ttf);
+  src: url(/fonts/FunnelSans-VariableFont_wght.ttf);
+}
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+#main {
+  height: 100%;
+  width: 100%;
+  background-color: rgb(231, 227, 227);
+}
+#main #nav {
+  height: 40px;
+  width: 100%;
+  background-color: #212121;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 3%;
+}
+#nav a {
+  color: gainsboro;
+  text-decoration: none;
+  text-transform: capitalize;
+  font-family: "f2";
+  font-weight: 400;
+  font-style: normal;
+}
+#nav i {
+  color: white;
+}
+#center {
+  height: 80%;
+  width: 100%;
+  background: url(https://www.apple.com/v/home/ci/images/heroes/iphone-17-pro/hero_iphone_17_pro__bknyzxfk2agi_large.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+#center h1 {
+  color: white;
+
+  font-weight: 900;
+  text-align: center;
+  padding: 50px 0 0 0;
+  font-family: f2;
+}
+#center h3 {
+  color: white;
+  font-weight: 300;
+  text-align: center;
+  padding: 10px;
+  font-family: f2;
+}
+#center #btn {
+  display: flex;
+  justify-content: center;
+  align-items: baseline;
+}
+#center .btn1 {
+  padding: 6px 10px;
+  text-align: center;
+  color: white;
+  background-color: blue;
+  border-radius: 15px;
+  font-family: f2;
+}
+#center .btn2 {
+  padding: 5px 10px;
+  text-align: center;
+  color: white;
+  background-color: transparent;
+  border: 1px solid blue;
+  margin: 10px;
+  border-radius: 10px;
+  font-family: f2;
+}
+#center .btn2:hover {
+  background-color: blue;
+}
